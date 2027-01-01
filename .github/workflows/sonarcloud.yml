@@ -58,7 +58,7 @@ jobs:
           name: coverage-lcov
           path: ${{ inputs.working-directory }}/coverage
       - name: Scan
-        uses: SonarSource/sonarqube-scan-action@v8.5.1
+        uses: SonarSource/sonarqube-scan-action@v9.0.0
         timeout-minutes: 15
         env:
           SONAR_TOKEN: ${{ secrets.sonar-token }}
